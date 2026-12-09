@@ -1,5 +1,5 @@
 {% set name = "ca-policy-lcg" %}
-{% set version = "1.148" %}
+{% set version = "1.149" %}
 
 package:
   name: {{ name|lower }}
@@ -20,214 +20,214 @@ package:
 
 source:
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_policy_lcg-{{ version }}.tar.gz
-    sha256: 0611b0cb25a61578864f42ce4fc75144dbaad060fe4c578e7929fbd9434e37f8
+    sha256: 70b5dd3b9594b939548007b1566ab7d0cc89cd25d6e56fd020940c15354b73fe
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_ANSPGridCA2-{{ version }}.tar.gz
-    sha256: c94c9f3d97dea350c9349df94f60f1e478da4382221ff1d4f1b553b151515826
+    sha256: e98a71271db4050d0b5ad62be7b5e44dfdb649f24525baaca05837d5532f0a2e
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_ASGCCA-2007-{{ version }}.tar.gz
-    sha256: 4a14da02abdf77675ad96d609ba1218cd805a5277b1f15687835be345f2c7bf1
+    sha256: 6af674f4c85f886f72465d8b4051cf20681dfbe1e0254fc825905836201e83a3
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_ArmeSFo-{{ version }}.tar.gz
-    sha256: c4705a2b354808c2399a29fbbf4ffda70bf2a343a6d95915a34966954b727eed
+    sha256: 2e5a8d7c7e5619f4c1705abb8edb53b234dbd70b1cb67883adf710e31172781d
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_BG-ACAD-CA-{{ version }}.tar.gz
-    sha256: 917eb279553e5ba27d6d70f0ff6061cf12336de1c03e9accff4578a88d5edfde
+    sha256: 9a0e690ab1c5eb519fe01a51c6e7d492bf715dbc189658c404ec22f2c636dbe4
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_CERN-GridCA-{{ version }}.tar.gz
-    sha256: b85c9c77a5376959609831c31870458429ff2733078c15ff5a7cb5def425a359
+    sha256: cd3341a86646db66d25995541dbe093b5e04f07d9f34416e1888d4568a8f1b34
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_CERN-GridCA-2-{{ version }}.tar.gz
-    sha256: 826493fd24b8310bc722fa3b4ce44386a2a644b533e8035dbca7a6c7a8aa4bbf
+    sha256: f262bfcfdf58dda45cadada6038d48e72bf6bfa83405eabb5db24de2943ccf7d
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_CERN-Root-2-{{ version }}.tar.gz
-    sha256: 8968309ad04f806fd747df11805e3ef5962fd2a75f2c7d403c50966cb84d5c17
+    sha256: 2c52bcc020ae13096416280b38d241fe25162d7a2b20cde488d5fcfe1a5d3e54
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_CERN-Root-3-{{ version }}.tar.gz
-    sha256: 50a61a30f386c13ea1308735744909f96842746d6dd69b5de998dcaed61d8c78
+    sha256: 352d43796328f6ab8e790c59d2a771d0ddaca0f799e3535ef0bfa72bbab6b980
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_CESNET-CA-4-{{ version }}.tar.gz
-    sha256: 927fb046635f86630a458fe4b082a65313673dd89ddae6d513d560a2162d2750
+    sha256: 86228474cf65ec0f643ef2b02629fe39bb48837a11d8f7076e3e763d3749e3f1
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_CESNET-CA-5-{{ version }}.tar.gz
-    sha256: 1195860f2cf8bee0c2d65845e5856688445cfd347aff252b59cc7ae5d75b4304
+    sha256: 9304549faee283313f481e17b3dfa5cc6dfe47a4a75747ba8d91c637f12a6d40
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_CESNET-CA-Root-{{ version }}.tar.gz
-    sha256: c335c37ab1ddda721528f499a6a0c5890cec84f9178c88c094caefebb6d10c43
+    sha256: b036bdfed2b6e02333354953fbf1814b767a74dca827d7cc409b90fe1c49f55f
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_CESNET-CA-Root2-{{ version }}.tar.gz
-    sha256: 411fb88ba73fd0fb00a883f46099a23099daaf2a211f5cb77181d23e6ebf7176
+    sha256: d1303e2b58194a1ae772f9f7cd2c8b92c0e868320b5bde73e290b3d785dcf553
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_DCAROOT-G1-{{ version }}.tar.gz
-    sha256: 76544194642ac3951a378302ed17c0d2166bd5fd055a83dc90f03614527b4ce4
+    sha256: 605169c94bc0167bf72fe13a4aadf4934692ed66bbfd17d79cbd00ad470a5742
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_DFN-GridGermany-Root-{{ version }}.tar.gz
-    sha256: 5ef8bf105d9160b567f49beda65bfa914b091852f27401b07e11f2ea7cda4608
+    sha256: 287cb5acd1b2b8631f603a0417096e236bb19d4c3623ac7f876702768de8a8a7
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_DZeScienceG2-{{ version }}.tar.gz
-    sha256: 7ee4a76cde21e53cfed5a9e9c15d49f81b67db2dacb3675bad6d4baf55ab7d7e
+    sha256: 8e021f1b08e0bdf32495f1b85909d8464c72cc37c4141d08282fec990a5b9be7
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_EMOVTLSCAG2A1-{{ version }}.tar.gz
-    sha256: cfc1e00d07c6fd77b3ae5bd057c4d8d52320444e495bf158b60291eed710d61e
+    sha256: 7ca206dc7512e96aef3fa32fa49c9a53d8471b5defdcfe881f1d831f461b7f81
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_EMOVTLSCAG2B-{{ version }}.tar.gz
-    sha256: f3b2882b7b03b7b24a1f76648a4c88ccbdef32b1f0d0c44fe83755c823cc6f60
+    sha256: b57ebf8b4230efe3383ecd4d404abc104503c436761339d62f06c1d50993fc76
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_EMOVTLSCAG2C-{{ version }}.tar.gz
-    sha256: 76a088a6dafd51ab55b8b805e7902f21c55d37fea7aa49c74f1e0720c8f16654
+    sha256: 3967fe99307954f18f0f7d249923d91312f2929db900e8f552ea5459c7cdd1e4
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_GEANTTCSAuthenticationECCCA5-{{ version }}.tar.gz
-    sha256: ba6bbcd89ffea62cacb777654740ca119b856910ff595597cc2f575754e296fa
+    sha256: e98230a4eacb8ed5d2e695b4db7681887038ba990d95efd3337bd54df7c46c73
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_GEANTTCSAuthenticationRSACA5-{{ version }}.tar.gz
-    sha256: 40b5f242d5949626fbb39e6d2b1995326287f0eef332f0d58277099b33281f21
+    sha256: 73b58df2f69b7f75e65ca04b1673eeda3535b1e1e21acddd9a17ec316e7f1d10
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_GEANTTCSRETrustECCRootCA5-{{ version }}.tar.gz
-    sha256: a5edf3f9c4985ed974c282c26955964f8194b4a6369f59f24d2107212a383af9
+    sha256: 71154962539e6245dc5c0663401f85df0d7f6c47edf15c5ac7bc1cb040b0e98d
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_GEANTTCSRETrustRSARootCA5-{{ version }}.tar.gz
-    sha256: 47f4fc88340662cfdc25e2fff5f0cb061df6e280f8b4d73f37846bb42fce60e2
+    sha256: beb6fe58bc4c23f388f4b4e72128c5e9fbd469925445b0bce135be814ffa6161
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_GridCanada-{{ version }}.tar.gz
-    sha256: a0ca55045d530721f387a83100cb95728e62eb3789e8aa69def7abe61ec740f9
+    sha256: 5a8744a3dffebc4c8792423c115a20e8d29d1ef54ff679398b456a86e9dfda13
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_HARICAGEANTTLSECC1-{{ version }}.tar.gz
-    sha256: c9c81e68052d0bdcd2285fd06a5894e01797c03c73743f24532dcf2664d8fe2d
+    sha256: 28cce5c2afbf0b3676109c4d1c2ffae8fa58ab2947789d38905df47aa289c8c3
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_HARICAGEANTTLSRSA1-{{ version }}.tar.gz
-    sha256: d5eb2cf8278f4167b88c46457d36dcefd463e061b1bbdfc4a04e5a7abba8b30a
+    sha256: 15bd1d9272760ea65e10433b884eba71258f11388fcbc63c7876b6cc47a9d3d5
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_HARICAOVTLSECC-{{ version }}.tar.gz
-    sha256: 1907946ecbddc26156dddf3e2513b59217b0d5c5fc79cc3ca5b25bb3b6c7e716
+    sha256: 6f44a93063cbc300c00a9c6ad68300453b5384b661cdae1e5a79eadf9293b36f
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_HARICAOVTLSRSA-{{ version }}.tar.gz
-    sha256: a384b1d307bf42653f7c16e986786992505c5004dca9082e21f91388c65d6eef
+    sha256: 65446314329c412cf40af4e186403b764e77350f98fdedf1f7b69e34dcbf3f61
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_HARICATLSECCRootCA2021-{{ version }}.tar.gz
-    sha256: e644f39cd9c33256c61537c5ef59fde70adaf59b070dbd300f7b7455451f52ca
+    sha256: 33c54acd1829c08c176d8f2101f06346c0b15012f9e6432339c9acf92f54da48
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_HARICATLSRSARootCA2021-{{ version }}.tar.gz
-    sha256: 8a39acd20268793c3a090b6ba29e05c5c8f32f2a063b65b4a23e15e25834299e
+    sha256: f2ad6b2a4857872e8703597fc03ab1abde7145f8b69e02b19387f77f1326062e
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_HellenicAcademicandResearchInstitutionsECCRootCA2015-{{ version }}.tar.gz
-    sha256: 73aabd79883eac5720847f8ae484e90a0b4a48105d318dc264fd4db0de48c1c2
+    sha256: ad6289dd5aa10a0de7c966379f5102bcfd432ba5b6c0ba3c154d21effdcfc89b
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_HellenicAcademicandResearchInstitutionsRootCA2015-{{ version }}.tar.gz
-    sha256: d82dd0f305cd4765587e497baf3b4085ff892be85c5bd4bf6808aa6d1613ff5c
+    sha256: 044b7ef26e3406906e9c86e92fffb80a48eebf3a22b3540c1ad9fbf4514f4712
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_IGCA2-{{ version }}.tar.gz
-    sha256: 17f942501baf1c79e502f9c5d3f68d10d64222b2540ec37165c9a5dfe0520921
+    sha256: 8ac1461ea91d68a15ca45ff47ff4b01c5ed92ca6527a4ef143fc2513fd3922c5
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_IHEP-2013-{{ version }}.tar.gz
-    sha256: 377b717d3a72da1de4810a139b361aeff3ae87a7811fe7feea2d853e77281d31
+    sha256: b70055acf89935b07399ea09d0385c4504936f40ea8e7e9c6ac6808de135eca2
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_IHEP-2026-ICA-{{ version }}.tar.gz
-    sha256: 8755de9dea0875c1c0f0df6014a5bf57cad31cf882c4da3d7eaa786d2319beee
+    sha256: 87e7ce94330c51934980f1948204fee169b3a641fe8b74ebc28c589c4b8645a4
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_IHEP-2026-Root-{{ version }}.tar.gz
-    sha256: 67b5dc7186a2cd7442cdb74a6816d35e6051d2c74e9eb1fbeefc65e5eaaa3a80
+    sha256: 09c704fb7c9bbd80390f230a63324e4a82ff29f9a2c664e40fe689357f6aacb9
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_IRAN-GRID-GCG-G2-{{ version }}.tar.gz
-    sha256: 8ab9928abde39e51de0978ef03faecabb8c2accf114248c0aea300c44a57d299
+    sha256: 2375095f227d465a0a7049c4e6d411da5eefa301fd339ffec41dc9b3d80b0dc7
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_InCommon-RSA-IGTF-Server-CA-3-{{ version }}.tar.gz
-    sha256: d3c1c1937499be9c7c69369c273697eff6dd8ab422597cda3baa6864513f2e69
+    sha256: eafc92bc1a47b58dfdd7c2ff7e677159942e8170e81e6f32954d208a8f58a221
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_InCommon-RSA-IGTF-Server-CA-4-{{ version }}.tar.gz
-    sha256: 97df66500f6836acdc4521af6444d2f1f1300bde9a65892280b7a39ee324a65c
+    sha256: a517e74fb0a4c0fa8572a8e4fb50c7f810589e5952b8c820a6cc4e7b793843a6
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_KEK2024-{{ version }}.tar.gz
-    sha256: 3e63947155b27c985f7917c00ef6bf7650285a78526271a3f9a97210c9c8c6be
+    sha256: 38c154e04b764b46a4a24461f55098bbe54f3d65dbd1b325214bd831e38afaa9
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_KISTIv3-{{ version }}.tar.gz
-    sha256: d5ec821324eefff5be9db5b31061f6de726bee73ffa14ac52bd73d139973ac07
+    sha256: 42d4ace5a00ccd8bec797d2afe5ef6b5baf317a18c84d0d6a3be052f4b8af2ac
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_MREN-CA-{{ version }}.tar.gz
-    sha256: 49eecdd6c5fde4552e6d4d901a9b2ee8581d008aaf47aefbb163368e9612f78a
+    sha256: 6f6e704ee6c81bd96eea45905fe2e7eac69d1310e1b0effbe014af24c849aea8
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_MaGrid-{{ version }}.tar.gz
-    sha256: 914ec30caceee70d2c500bff2425d8a86c67075e9adcd642906d504cabcbe8f0
+    sha256: 6a296a8ca8af9775e4a801fd477c8ecafd8064ce3114a39fb59bb76b0b9e2d1f
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_NIKHEF-{{ version }}.tar.gz
-    sha256: b5774bf64fb085d03e1132af759eac71cec688fde08e7e3e55f405abadcdb7c5
+    sha256: 8c8efe5a6c651e20585fcc833f453ed7bab4e4daa9912d7f4e2788dd30e9d8f5
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_NorduGrid-2015-{{ version }}.tar.gz
-    sha256: 8a4eefeff29cb5b848d67bc5e5799234cc5c6941b6fe6ef892961e4eb2989053
+    sha256: f87540176fd7b2f5a2358471baa95da0b3749db206fbb286ffc7c037763eb344
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_PK-Grid-2007-{{ version }}.tar.gz
-    sha256: dc63fb42ea1c7e8f254537bdc2dc25c4b5b131eb9ce6e4aba1e563952df3728d
+    sha256: 9a2e93fe1165cf90244901362d5de708504b9b08197e57776978cce6e3ac54f2
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_PKIUNAMgrid-{{ version }}.tar.gz
-    sha256: f7ad37feb49275d3b7fdcba36c45991db6dcb3b84c28da563fdb4f38ca45b859
+    sha256: 1fd58ccfd4321643f748f1673cdde11077651468375fc5fcc78add6c86c9ef5e
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_PolishGrid-2019-{{ version }}.tar.gz
-    sha256: 48dc28bb665945fee882bedd1042285d73e6b190eb502cbc177c835150d2ddcd
+    sha256: 011c61f27ff245d916a269c3191f20643564fd986cbe5c2bcef090ae80ec1a4b
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_RDIG-{{ version }}.tar.gz
-    sha256: 2987db2a2071071149890a9805935a06a6b53c78f082418aa284278a3ab9e724
+    sha256: f39458c05f18ff448cb781420610f1ddf8596104714efe2fb9b83a66cdb447e7
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_REUNA-ICA-C5-{{ version }}.tar.gz
-    sha256: e95669e0034a987c1277cdcad35773d8c85d244d48f12d5d0d749c2f9606f719
+    sha256: 1106e62e5f5173752ff5c68b3dcf1eab1584ab28760a1df710dc011ef5406ad3
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_RomanianGRID-{{ version }}.tar.gz
-    sha256: 04994e3062fc82aefbb6d5203c02a468f5d3d4f0ae1d803e844cc91909e4afe0
+    sha256: 3a5d3794dd8ca93771742c6bcedf3c8ef01300b8145ef9812fe39a3f48849a40
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_SiGNET-CA-{{ version }}.tar.gz
-    sha256: 566e92963c28310d0e6119f6ace331ffc2097a64bc9e3df69acc5f0426129221
+    sha256: 878c76d364c60be4f704c8f9b431a34ccb44b3ceb908ddfdaee92ce072094eff
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_SlovakGrid-{{ version }}.tar.gz
-    sha256: bef50cadd3b60005f4da31d1fa2a8ae0a85033d2fe8c0a603b5ff6752ed2e890
+    sha256: e2ed14e8ab60547c62d239e77ed14f976a65e0f3b019e94794ae22cb2f5efc07
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_TRGrid2024-{{ version }}.tar.gz
-    sha256: 04cc3f54a0deff58d27ea86134604f014717665fef230574a3c5308ec9f2061d
+    sha256: e79e1f1ac7560e406544702ad3785d7180659a85263f0b33cf933ff512744600
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_UGRID-G2-{{ version }}.tar.gz
-    sha256: 3f8d1cf930ae6b707e8cdab09a5f02e34128363f1e3512e0823b17193d52fd60
+    sha256: 87d96f06444b00dba61285c330c2309c7648ef5c41a11632463921c3384c8d69
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_UKeScienceCA-2B-{{ version }}.tar.gz
-    sha256: d69af1e40ac17509e3d21d30c096c2bffb2827903a2fb52ab66d538429efe321
+    sha256: 3cf711ce27e69e1466a8d075b49a7e292dafda51108ed4b4cb7001ab8189c823
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_UKeScienceCA-3B-{{ version }}.tar.gz
-    sha256: 8ca3dbe6e7d24394dd99d99d525e72eed1febb144fb61c9a9c6e9b7150e4dc7f
+    sha256: b03fcb3504576d1413436472c112e54f4af492f9b1c46d411679ae13924b9a6c
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_UKeScienceRoot-2007-{{ version }}.tar.gz
-    sha256: 133b21b27e7e87811e421b80ca51076dad2dc2d3cd9d6d030f6965317516e73d
+    sha256: 4317a02e54ee170a02e8d2123b21099341d8cc2ef7ffd5d32165100ef0abbd60
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_UKeScienceRoot-2026-{{ version }}.tar.gz
-    sha256: e6688dee1b1ad614c19be0026b048ab24dcca31590e5ab78abad8776076267da
+    sha256: 3deb8e1b8d0d8093c5ba0470061b9cc4fc9184ef15ad004bd7f7f241957fb6cf
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_UNAMgrid-ca-{{ version }}.tar.gz
-    sha256: 4beeac3c8370a58981eab6fdb2818866ef8a6f77faf74469bc59f0f6720c4821
+    sha256: 8369727a378a3f7213919bfce1b4943cc7644c28976ce219afc2f3568f3dcae0
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_USERTrustRSACertificationAuthority-{{ version }}.tar.gz
-    sha256: c7d188a69df467c3a94bee0f21100871d4db2ee460be5f0783882cefbd636ebb
+    sha256: ebe4459baf3e14f613c752722b52d689511ca7e627914cb05f2388df4377f6ec
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_eMudhra-TrustedRootCAC4-{{ version }}.tar.gz
-    sha256: eb1ff21b60ea87091cc97e631c5fbdd74b7344b8f45f923a35cd11ab15fc94e1
+    sha256: 78732fea0befd1524385ce60c94d474440cfe0000b1ce7536fdebaee90fa28f0
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_eMudhra-TrustedRootCAC5-{{ version }}.tar.gz
-    sha256: 99462eac7c9b2f7c510f822b0667b1fb301a7e9f1d2756117a644d324b179009
+    sha256: 9fe3116b325563964eb72aa9e26e08f20f4be1ee3b380e1eafd7277dc87c7606
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_emSignRootCAG1-{{ version }}.tar.gz
-    sha256: 4d8e19ee0d95e0f13f91720a5d7f658af0861ff945781761c8fa0d4af26de5f4
+    sha256: 74685829ccd595e13a0bedfd6d63717e3635dedb2fe61b7e74fc60c0fbff0d62
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_emSignRootTLSCAG1-{{ version }}.tar.gz
-    sha256: 90e3ed609ceb4b6a3fffd438a5ffe528e72bbc20ee00b10955f396b50472e40e
+    sha256: 82ef2311b22d3ac3e63174de5c0b26f5b6009c31caab9de43a67c8a6d9cc365a
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_emSignSSLCAG1-{{ version }}.tar.gz
-    sha256: 4b002693180008a5746498e832485833adb4ada65eec854aace0f77a238a963e
+    sha256: 6ca2aac22751de56c791bc5dd303eb67c353d1a2b202e7af838a1414bc8b3026
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_emigtfc4-{{ version }}.tar.gz
-    sha256: 509680e756e28ab9b884700b47c9f5fe92478424c5866e509b8c3550ee902821
+    sha256: 8d3dca0bdcec5a7c7e14cf1bc47a701cce9fd3453f70aaef76bfa4beac2ae036
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_emigtfc5-{{ version }}.tar.gz
-    sha256: 453372fdc3860ee74de2782a065fb84306e6b1e02e1c8d9ad5a8c15bd85f69d6
+    sha256: 3aa4bafe4c0d5f35fa56205e643b80b994df3f44212db3e6e351049877217f80
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_emigtfc5r1-{{ version }}.tar.gz
-    sha256: c786af65f9ed493b67feb38a9c1ece57feda09bd4f66431bbd7b9c50fe5e42d5
+    sha256: 97079cb293bea04a36614a582c1a75968390fab0bb2af1d1ddfa6b9a7c00f0c8
     folder: ca-policy-lcg
   - url: https://repository.egi.eu/sw/production/cas/1/current/tgz/ca_seegrid-ca-2013-{{ version }}.tar.gz
-    sha256: 8b6619bac3dc111c3e8ee36c6644254b7c7efc0aab530451abd735b920a71095
+    sha256: 8c783fdd4ff73399468b280ccc734f64c6d27064a61c1711efa755a79cf492c6
     folder: ca-policy-lcg
 
 build:
